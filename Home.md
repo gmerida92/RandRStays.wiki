@@ -13,7 +13,8 @@ The player can neither slow down the falling pieces nor stop them. The objective
 ## Pages
 ## Features
 ## Future Implementations
-Levels and Increased Fall Speed
-Player Allowed Accelerate Fall Speed
-Difficulty Setting
-Multiplayer
+* Levels and Increased Fall Speed
+* Player Allowed Accelerate Fall Speed
+* Difficulty Setting
+* Multiplayer
+* WebSocket
